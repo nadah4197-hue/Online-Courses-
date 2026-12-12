@@ -1,0 +1,7 @@
+<section class="container pt-5 text-center"><h1>Explore sample pricing</h1><p>Choose a category to filter the learning tracks.</p><div class="d-flex flex-wrap justify-content-center gap-2">
+  @for (category of arr; track category) {
+    <button type="button" class="btn" [class.btn-success]="selected === category" [class.btn-outline-success]="selected !== category" (click)="selectcategory(category)">{{ category }}</button>
+  }
+</div></section>
+<app-team [category]="selected" (eventt)="messagefromchild=$event"></app-team>
+@if (messagefromchild.trim()) { <p class="text-center" aria-live="polite">Selected: {{ messagefromchild }} (demo only)</p> }

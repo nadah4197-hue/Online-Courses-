@@ -1,0 +1,81 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.parent {
+  background-image: url("../../assets/download.jfif");
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 600px;
+  color: #fff;
+  position: relative;
+}
+
+.header .mid > div i {
+  font-size: 40px;
+}
+
+.header .right i {
+  font-size: 15px;
+  background-color: rgba(255, 255, 255, 0.4);
+  color: #22c8ba;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.nav {
+  height: 65px;
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.nav ul li a {
+  cursor: pointer;
+  font-weight: bold;
+  color: #fff;
+}
+
+.active {
+  color: #22c8ba !important;
+}
+
+.nav .certificate {
+  width: 34%;
+  background-color: #22c8ba;
+  color: #fff;
+  border: none;
+  height: 100%;
+  font-weight: bold;
+}
+
+.nav .menu-toggle {
+  border: none !important;
+}
+
+.page {
+  font-weight: bold;
+  margin-top: 170px;
+}
+.page .home-span {
+  cursor: pointer;
+}
+.page .home-span:hover {
+  color: #22c8ba;
+}
+
+.page h3 {
+  font-size: 60px;
+}
+
+.parent .menu {
+  position: absolute;
+  top: 160px;
+  left: 5%;
+  width: 90%;
+  background-color: rgba(34, 200, 186, 0.4);
+  z-index: 10;
+}
+.parent .menu ul li a {
+  text-decoration: none;
+  color: #fff;
+}

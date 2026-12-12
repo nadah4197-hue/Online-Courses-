@@ -1,0 +1,11 @@
+<section class="container py-4">
+  <h2 class="text-center">{{ category || 'Sample learning tracks' }}</h2>
+  <div class="row g-3 justify-content-center">
+    @for (p of filter; track p.name) {
+      <div class="col-12 col-md-6 col-lg-4"><div class="card h-100 text-center p-3">
+        <h3 class="h5">{{ p.name }}</h3><p>{{ p.cat }}</p><p class="fw-bold">{{ p.price }}</p>
+        <button type="button" class="btn btn-outline-success" (click)="senddata(p.name)">Select track</button>
+      </div></div>
+    }
+  </div>
+</section>
